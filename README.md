@@ -81,3 +81,4 @@ klik-app/
 - **Locatie**: nu is `city` een los tekstveld; voor echte "in de buurt"-matching heb je coördinaten en een geo-query nodig (bijv. PostGIS in Supabase).
 - **Moderatie**: een simpel dashboard of proces om rapportages (`reports`-tabel) te bekijken en op te volgen.
 - **Deployen**: bijvoorbeeld naar Vercel of Netlify (`npm run build` en de `dist`-map hosten), met dezelfde env-variabelen ingesteld in het hosting-platform.
+# klik-app-mvp
